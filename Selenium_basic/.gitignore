@@ -1,0 +1,9 @@
+target/
+test-output/
+screenshots/*.png
+logs/*.log
+*.class
+.idea/
+*.iml
+.vscode/
+.DS_Store
